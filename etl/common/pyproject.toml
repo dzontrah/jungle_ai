@@ -1,0 +1,19 @@
+[project]
+name = "weather-data-pipeline"
+version = "1.0.0"
+description = "Weather data ETL pipeline for Open-Meteo API"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0.0",
+    "requests>=2.31.0",
+    "pyarrow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
